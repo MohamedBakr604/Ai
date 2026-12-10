@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevSync - Matching</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><span class="logo" aria-hidden="true">D</span><span>DevSync</span></div>
+    <div class="top-tools">
+      <label class="who"><span id="whoLabel"></span>
+        <select id="userSel" aria-label="User"></select>
+      </label>
+      <button class="ghost" id="langBtn" data-act="lang" type="button"></button>
+    </div>
+  </div>
+  <nav id="tabs" class="tabs" role="tablist"></nav>
+</header>
+<main id="view" class="wrap" aria-live="polite"></main>
+<div id="modal" class="modal" hidden></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
